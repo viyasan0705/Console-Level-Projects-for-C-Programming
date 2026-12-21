@@ -2,8 +2,7 @@
 
 struct Student {
     int id;
-    int type; 
-    union {
+union {
         int marks;
         char grade;
     } result;
